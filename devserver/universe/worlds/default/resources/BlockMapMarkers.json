@@ -1,0 +1,14 @@
+{
+  "Markers": {
+    "2017612689567647423": {
+      "Position": {
+        "X": 1727,
+        "Y": 112,
+        "Z": 421
+      },
+      "Name": "server.items.Forgotten_Temple_Portal_Enter.name",
+      "Icon": "Temple_Gateway.png",
+      "MarkerId": "2ef0778f-9b6c-4f11-9fd8-e587af8746aa"
+    }
+  }
+}

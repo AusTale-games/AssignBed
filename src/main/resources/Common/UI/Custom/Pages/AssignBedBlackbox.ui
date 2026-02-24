@@ -1,0 +1,72 @@
+$C = "../Common.ui";
+$Sounds = "../Sounds.ui";
+
+$C.@PageOverlay {
+  LayoutMode: Middle;
+
+  $C.@DecoratedContainer {
+    Anchor: (Width: 520);
+
+    #Title {
+      $C.@Title {
+        @Text = "Assign Bed";
+      }
+    }
+
+    #Content {
+      Padding: (Vertical: 32, Horizontal: 45);
+
+      Label #Description {
+        Text: "Assign this bed to yourself or another player.";
+        Style: (...$C.@DefaultLabelStyle, Wrap: true, HorizontalAlignment: Center);
+      }
+
+      Label {
+        Anchor: (Top: 18);
+        Text: "Player Name";
+        Style: (RenderBold: true, RenderUppercase: true, TextColor: #94a7bb);
+      }
+
+      Label #Error {
+        Style: (RenderBold: true, TextColor: #bb3333);
+        Visible: false;
+      }
+
+      $C.@TextField #TargetInput {
+        Anchor: (Top: 10, Height: 44);
+      }
+
+      Group {
+        LayoutMode: Center;
+        Anchor: (Top: 8);
+
+        $C.@TextButton #AssignButton {
+          @Sounds = $Sounds.@SaveSettings;
+          @Anchor = (Right: 4);
+          Text: "Send Request";
+          FlexWeight: 1;
+        }
+
+        $C.@SecondaryTextButton #CancelButton {
+          @Sounds = $Sounds.@ButtonsCancel;
+          @Anchor = (Left: 4);
+          Text: "Cancel";
+          FlexWeight: 1;
+        }
+      }
+
+      Group {
+        LayoutMode: Center;
+        Anchor: (Top: 6);
+
+        $C.@SecondaryTextButton #AssignSelfButton {
+          @Sounds = $Sounds.@ButtonsLight;
+          Text: "Assign to me";
+          FlexWeight: 1;
+        }
+      }
+    }
+  }
+}
+
+$C.@BackButton {}

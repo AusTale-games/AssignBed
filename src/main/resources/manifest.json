@@ -1,0 +1,18 @@
+{
+    "Group": "AusTale",
+    "Name": "AssignBed",
+    "Version": "1.0.3",
+    "Description": "AssignBed lets players bind respawns to another player's bed with consent.",
+    "Authors": [
+        {
+            "Name": "WhiteMan"
+        }
+    ],
+    "Website": "",
+    "DisabledByDefault": false,
+    "IncludesAssetPack": true,
+    "Dependencies": {},
+    "OptionalDependencies": {},
+    "ServerVersion": "2026.02.19-1a311a592",
+    "Main": "games.austale.assignbed.AssignBedPlugin"
+}
